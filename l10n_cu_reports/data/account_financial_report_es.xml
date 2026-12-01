@@ -32,7 +32,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|','|', '|', '|',
             ('code', '=like', '101%'),
             ('code', '=like', '102%'),
@@ -42,7 +42,7 @@
             ('code', '=like', '106%'),
             ('code', '=like', '107%'),
             ('code', '=like', '108%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_03" model="account.financial.report">
             <field name="name">Efectivo en Banco y en Otras Instituciones (109-119)</field>
@@ -52,7 +52,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|','|', '|', '|',  '|', '|', '|',
             ('code', '=like', '109%'),
             ('code', '=like', '110%'),
@@ -65,7 +65,7 @@
             ('code', '=like', '117%'),
             ('code', '=like', '118%'),
             ('code', '=like', '119%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_04" model="account.financial.report">
             <field name="name">Inversiones a Corto Plazo O Temporales (120-129)</field>
@@ -74,7 +74,7 @@
             <field name="sequence">4</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '12%')]"/>
+            <field name="account_code_domain">[('code', '=like', '12%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_05" model="account.financial.report">
@@ -85,13 +85,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '130%'),
             ('code', '=like', '131%'),
             ('code', '=like', '132%'),
             ('code', '=like', '133%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_06" model="account.financial.report">
             <field name="name">Efectos por Cobrar Descontados (365)</field>
@@ -100,7 +100,7 @@
             <field name="sequence">6</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '365%')]"/>
+            <field name="account_code_domain">[('code', '=like', '365%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_07" model="account.financial.report">
@@ -110,7 +110,7 @@
             <field name="sequence">7</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '134%')]"/>
+            <field name="account_code_domain">[('code', '=like', '134%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_08" model="account.financial.report">
@@ -121,7 +121,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|','|',
             ('code', '=like', '135%'),
             ('code', '=like', '136%'),
@@ -129,7 +129,7 @@
             ('code', '=like', '138%'),
             ('code', '=like', '139%'),
             ('code', '=like', '154%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_09" model="account.financial.report">
             <field name="name">Provisión para Cuentas Incobrables (369)</field>
@@ -138,7 +138,7 @@
             <field name="sequence">9</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '369%')]"/>
+            <field name="account_code_domain">[('code', '=like', '369%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_10" model="account.financial.report">
@@ -148,7 +148,7 @@
             <field name="sequence">10</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '140%')]"/>
+            <field name="account_code_domain">[('code', '=like', '140%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_11" model="account.financial.report">
@@ -158,7 +158,7 @@
             <field name="sequence">11</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '141%')]"/>
+            <field name="account_code_domain">[('code', '=like', '141%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_12" model="account.financial.report">
@@ -168,7 +168,7 @@
             <field name="sequence">12</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '142%')]"/>
+            <field name="account_code_domain">[('code', '=like', '142%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_13" model="account.financial.report">
@@ -178,7 +178,7 @@
             <field name="sequence">13</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '143%')]"/>
+            <field name="account_code_domain">[('code', '=like', '143%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_14" model="account.financial.report">
@@ -189,13 +189,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '146%'),
             ('code', '=like', '147%'),
             ('code', '=like', '148%'),
             ('code', '=like', '149%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_15" model="account.financial.report">
             <field name="name">Pagos Anticipados del Proceso Inversionista (150-152)</field>
@@ -204,12 +204,12 @@
             <field name="sequence">15</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '150%'),
             ('code', '=like', '151%'),
             ('code', '=like', '152%')
-            ]"/>
+            ]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_16" model="account.financial.report">
@@ -219,7 +219,7 @@
             <field name="sequence">16</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '153%')]"/>
+            <field name="account_code_domain">[('code', '=like', '153%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_17" model="account.financial.report">
@@ -230,12 +230,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '161%'),
             ('code', '=like', '162%'),
             ('code', '=like', '163%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_18" model="account.financial.report">
             <field name="name">Adeudos del Presupuesto del Estado (164-166)</field>
@@ -245,12 +245,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '164%'),
             ('code', '=like', '165%'),
             ('code', '=like', '166%')
-             ]"/>
+             ]</field>
         </record>
         <record id="ncc_financial_report_es_19" model="account.financial.report">
             <field name="name">Adeudos del Órgano u Organismo (167-170)</field>
@@ -260,13 +260,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '167%'),
             ('code', '=like', '168%'),
             ('code', '=like', '169%'),
             ('code', '=like', '170%')
-             ]"/>
+             ]</field>
         </record>
         <record id="ncc_financial_report_es_20" model="account.financial.report">
             <field name="name">Ingresos Acumulados por Cobrar (173-180)</field>
@@ -276,7 +276,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|','|', '|','|',
             ('code', '=like', '173%'),
             ('code', '=like', '174%'),
@@ -286,7 +286,7 @@
             ('code', '=like', '178%'),
             ('code', '=like', '179%'),
             ('code', '=like', '180%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_21" model="account.financial.report">
             <field name="name">Dividendos y Participaciones por Cobrar (181)</field>
@@ -295,7 +295,7 @@
             <field name="sequence">21</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '181%')]"/>
+            <field name="account_code_domain">[('code', '=like', '181%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_22" model="account.financial.report">
@@ -305,7 +305,7 @@
             <field name="sequence">22</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_01"/>
-            <field name="account_ids" search="[('code', '=like', '182%')]"/>
+            <field name="account_code_domain">[('code', '=like', '182%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_23" model="account.financial.report">
@@ -323,7 +323,7 @@
             <field name="sequence">24</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '183%')]"/>
+            <field name="account_code_domain">[('code', '=like', '183%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_25" model="account.financial.report">
@@ -333,7 +333,7 @@
             <field name="sequence">25</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '184%')]"/>
+            <field name="account_code_domain">[('code', '=like', '184%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_26" model="account.financial.report">
@@ -343,7 +343,7 @@
             <field name="sequence">26</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '185%')]"/>
+            <field name="account_code_domain">[('code', '=like', '185%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_27" model="account.financial.report">
@@ -353,7 +353,7 @@
             <field name="sequence">27</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '186%')]"/>
+            <field name="account_code_domain">[('code', '=like', '186%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_28" model="account.financial.report">
@@ -363,7 +363,7 @@
             <field name="sequence">28</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '187%')]"/>
+            <field name="account_code_domain">[('code', '=like', '187%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_29" model="account.financial.report">
@@ -373,7 +373,7 @@
             <field name="sequence">29</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '373%')]"/>
+            <field name="account_code_domain">[('code', '=like', '373%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_30" model="account.financial.report">
@@ -383,7 +383,7 @@
             <field name="sequence">30</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '188%')]"/>
+            <field name="account_code_domain">[('code', '=like', '188%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_31" model="account.financial.report">
@@ -393,7 +393,7 @@
             <field name="sequence">31</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '189%')]"/>
+            <field name="account_code_domain">[('code', '=like', '189%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_32" model="account.financial.report">
@@ -404,12 +404,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '370%'),
             ('code', '=like', '371%'),
             ('code', '=like', '372%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_33" model="account.financial.report">
             <field name="name">Medicamentos (190)</field>
@@ -418,7 +418,7 @@
             <field name="sequence">33</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '190%')]"/>
+            <field name="account_code_domain">[('code', '=like', '190%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_34" model="account.financial.report">
@@ -428,7 +428,7 @@
             <field name="sequence">34</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '191%')]"/>
+            <field name="account_code_domain">[('code', '=like', '191%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_35" model="account.financial.report">
@@ -438,7 +438,7 @@
             <field name="sequence">35</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '366%')]"/>
+            <field name="account_code_domain">[('code', '=like', '366%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_36" model="account.financial.report">
@@ -448,7 +448,7 @@
             <field name="sequence">36</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '192%')]"/>
+            <field name="account_code_domain">[('code', '=like', '192%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_37" model="account.financial.report">
@@ -458,7 +458,7 @@
             <field name="sequence">37</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '367%')]"/>
+            <field name="account_code_domain">[('code', '=like', '367%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_38" model="account.financial.report">
@@ -468,7 +468,7 @@
             <field name="sequence">37</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '193%')]"/>
+            <field name="account_code_domain">[('code', '=like', '193%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_39" model="account.financial.report">
@@ -478,7 +478,7 @@
             <field name="sequence">39</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '194%')]"/>
+            <field name="account_code_domain">[('code', '=like', '194%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_40" model="account.financial.report">
@@ -488,7 +488,7 @@
             <field name="sequence">40</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '195%')]"/>
+            <field name="account_code_domain">[('code', '=like', '195%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_41" model="account.financial.report">
@@ -498,7 +498,7 @@
             <field name="sequence">41</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '196%')]"/>
+            <field name="account_code_domain">[('code', '=like', '196%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_42" model="account.financial.report">
@@ -509,12 +509,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '205%'),
             ('code', '=like', '206%'),
             ('code', '=like', '207%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_43" model="account.financial.report">
             <field name="name">Inventarios Ociosos (208)</field>
@@ -523,7 +523,7 @@
             <field name="sequence">43</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '208%')]"/>
+            <field name="account_code_domain">[('code', '=like', '208%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_44" model="account.financial.report">
@@ -533,7 +533,7 @@
             <field name="sequence">44</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '209%')]"/>
+            <field name="account_code_domain">[('code', '=like', '209%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_45" model="account.financial.report">
@@ -544,7 +544,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|','|', '|',
             ('code', '=like', '70%'),
             ('code', '=like', '71%'),
@@ -553,7 +553,7 @@
             ('code', '=like', '722%'),
             ('code', '=like', '723%'),
             ('code', '=like', '724%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_46" model="account.financial.report">
             <field name="name">Producción Propia para Insumos (725)</field>
@@ -562,7 +562,7 @@
             <field name="sequence">46</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '725%')]"/>
+            <field name="account_code_domain">[('code', '=like', '725%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_47" model="account.financial.report">
@@ -572,7 +572,7 @@
             <field name="sequence">47</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '726%')]"/>
+            <field name="account_code_domain">[('code', '=like', '726%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_48" model="account.financial.report">
@@ -582,7 +582,7 @@
             <field name="sequence">48</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '727%')]"/>
+            <field name="account_code_domain">[('code', '=like', '727%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_49" model="account.financial.report">
@@ -592,7 +592,7 @@
             <field name="sequence">49</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '728%')]"/>
+            <field name="account_code_domain">[('code', '=like', '728%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_50" model="account.financial.report">
@@ -602,7 +602,7 @@
             <field name="sequence">50</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_23"/>
-            <field name="account_ids" search="[('code', '=like', '211%')]"/>
+            <field name="account_code_domain">[('code', '=like', '211%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_51" model="account.financial.report">
@@ -621,12 +621,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_51"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '215%'),
             ('code', '=like', '216%'),
             ('code', '=like', '217%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_53" model="account.financial.report">
             <field name="name">Cuentas por Cobrar a Largo Plazo (218-220)</field>
@@ -636,12 +636,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_51"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '218%'),
             ('code', '=like', '219%'),
             ('code', '=like', '220%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_54" model="account.financial.report">
             <field name="name">Préstamos Concedidos a Cobrar a Largo Plazo (221-224)</field>
@@ -651,13 +651,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_51"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '221%'),
             ('code', '=like', '222%'),
             ('code', '=like', '223%'),
             ('code', '=like', '224%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_55" model="account.financial.report">
             <field name="name">Inversiones a Largo Plazo o Permanentes (225-234)</field>
@@ -667,7 +667,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_51"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',  '|', '|', '|', '|', '|', '|', '|',
             ('code', '=like', '225%'),
             ('code', '=like', '226%'),
@@ -679,7 +679,7 @@
             ('code', '=like', '232%'),
             ('code', '=like', '233%'),
             ('code', '=like', '234%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_56" model="account.financial.report">
             <field name="name">Activos Fijos</field>
@@ -697,12 +697,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '24%'),
             ('code', '=like', '250%'),
             ('code', '=like', '251%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_58" model="account.financial.report">
             <field name="name">Depreciación de Activos Fijos Tangibles (375-388)</field>
@@ -712,13 +712,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '375%'),
             ('code', '=like', '376%'),
             ('code', '=like', '377%'),
             ('code', '=like', '378%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_59" model="account.financial.report">
             <field name="name">Fondos Bibliotecarios (252)</field>
@@ -736,7 +736,7 @@
             <field name="sequence">60</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
-            <field name="account_ids" search="[('code', '=like', '253%')]"/>
+            <field name="account_code_domain">[('code', '=like', '253%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_61" model="account.financial.report">
@@ -746,7 +746,7 @@
             <field name="sequence">61</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
-            <field name="account_ids" search="[('code', '=like', '389%')]"/>
+            <field name="account_code_domain">[('code', '=like', '389%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_62" model="account.financial.report">
@@ -766,7 +766,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|','|', '|','|', '|', '|', '|',
             ('code', '=like', '255%'),
             ('code', '=like', '256%'),
@@ -777,7 +777,7 @@
             ('code', '=like', '261%'),
             ('code', '=like', '262%'),
             ('code', '=like', '263%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_64" model="account.financial.report">
             <field name="name">Activos Fijos Intangibles en Proceso (264)</field>
@@ -786,7 +786,7 @@
             <field name="sequence">64</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
-            <field name="account_ids" search="[('code', '=like', '264%')]"/>
+            <field name="account_code_domain">[('code', '=like', '264%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_65" model="account.financial.report">
@@ -796,7 +796,7 @@
             <field name="sequence">65</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
-            <field name="account_ids" search="[('code', '=like', '39%')]"/>
+            <field name="account_code_domain">[('code', '=like', '39%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_66" model="account.financial.report">
@@ -807,7 +807,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|','|', '|','|', '|','|', '|','|', '|','|', '|', '|',
             ('code', '=like', '265%'),
             ('code', '=like', '266%'),
@@ -823,7 +823,7 @@
             ('code', '=like', '276%'),
             ('code', '=like', '277%'),
             ('code', '=like', '278%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_67" model="account.financial.report">
             <field name="name">Plan de Preparación de Inversiones (279)</field>
@@ -832,7 +832,7 @@
             <field name="sequence">67</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
-            <field name="account_ids" search="[('code', '=like', '279%')]"/>
+            <field name="account_code_domain">[('code', '=like', '279%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_68" model="account.financial.report">
@@ -842,7 +842,7 @@
             <field name="sequence">68</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_56"/>
-            <field name="account_ids" search="[('code', '=like', '28%')]"/>
+            <field name="account_code_domain">[('code', '=like', '28%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_69" model="account.financial.report">
@@ -861,7 +861,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_69"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|','|', '|','|',
             ('code', '=like', '300%'),
             ('code', '=like', '301%'),
@@ -869,7 +869,7 @@
             ('code', '=like', '303%'),
             ('code', '=like', '304%'),
             ('code', '=like', '305%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_71" model="account.financial.report">
             <field name="name">Gastos Financieros Diferidos (306-307)</field>
@@ -879,11 +879,11 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_69"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|',
             ('code', '=like', '306%'),
             ('code', '=like', '307%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_72" model="account.financial.report">
             <field name="name">Gastos del Proceso Inversionista Diferidos (310-311)</field>
@@ -892,7 +892,7 @@
             <field name="sequence">72</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_69"/>
-            <field name="account_ids" search="[('code', '=like', '310%')]"/>
+            <field name="account_code_domain">[('code', '=like', '310%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_73" model="account.financial.report">
@@ -902,7 +902,7 @@
             <field name="sequence">73</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_69"/>
-            <field name="account_ids" search="[('code', '=like', '312%')]"/>
+            <field name="account_code_domain">[('code', '=like', '312%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_74" model="account.financial.report">
@@ -921,11 +921,11 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|',
             ('code', '=like', '330%'),
             ('code', '=like', '331%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_76" model="account.financial.report">
             <field name="name">Faltantes de Bienes en Investigación (332-333)</field>
@@ -935,11 +935,11 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|',
             ('code', '=like', '332%'),
             ('code', '=like', '333%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_77" model="account.financial.report">
             <field name="name">Cuentas por Cobrar Diversas-Operaciones Corrientes (334-341)</field>
@@ -949,7 +949,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|', '|', '|', '|',
             ('code', '=like', '334%'),
             ('code', '=like', '335%'),
@@ -959,7 +959,7 @@
             ('code', '=like', '339%'),
             ('code', '=like', '340%'),
             ('code', '=like', '341%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_78" model="account.financial.report">
             <field name="name">Cuentas por Cobrar - Compra de Monedas (342)</field>
@@ -968,7 +968,7 @@
             <field name="sequence">78</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '342%')]"/>
+            <field name="account_code_domain">[('code', '=like', '342%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_79" model="account.financial.report">
@@ -979,12 +979,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '343%'),
             ('code', '=like', '344%'),
             ('code', '=like', '345%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_80" model="account.financial.report">
             <field name="name">Efectos por Cobrar en Litigio (346)</field>
@@ -993,7 +993,7 @@
             <field name="sequence">80</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '346%')]"/>
+            <field name="account_code_domain">[('code', '=like', '346%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_81" model="account.financial.report">
@@ -1003,7 +1003,7 @@
             <field name="sequence">81</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '347%')]"/>
+            <field name="account_code_domain">[('code', '=like', '347%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_82" model="account.financial.report">
@@ -1013,7 +1013,7 @@
             <field name="sequence">82</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '348%')]"/>
+            <field name="account_code_domain">[('code', '=like', '348%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_83" model="account.financial.report">
@@ -1023,7 +1023,7 @@
             <field name="sequence">83</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '349%')]"/>
+            <field name="account_code_domain">[('code', '=like', '349%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_84" model="account.financial.report">
@@ -1034,11 +1034,11 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|',
             ('code', '=like', '354%'),
             ('code', '=like', '355%'),
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_85" model="account.financial.report">
             <field name="name">Fondo de Amortización de Bonos-Efectivo y Valores (364)</field>
@@ -1047,7 +1047,7 @@
             <field name="sequence">85</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '364%')]"/>
+            <field name="account_code_domain">[('code', '=like', '364%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_86" model="account.financial.report">
@@ -1057,7 +1057,7 @@
             <field name="sequence">86</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_74"/>
-            <field name="account_ids" search="[('code', '=like', '374%')]"/>
+            <field name="account_code_domain">[('code', '=like', '374%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_87" model="account.financial.report">
@@ -1090,7 +1090,7 @@
             <field name="sequence">89</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '400%')]"/>
+            <field name="account_code_domain">[('code', '=like', '400%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_90" model="account.financial.report">
@@ -1101,12 +1101,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '401%'),
             ('code', '=like', '402%'),
             ('code', '=like', '403%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_91" model="account.financial.report">
             <field name="name">Cuentas por Pagar a Corto Plazo (405-415)</field>
@@ -1116,7 +1116,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|', '|', '|', '|', '|', '|', '|',
             ('code', '=like', '405%'),
             ('code', '=like', '406%'),
@@ -1129,7 +1129,7 @@
             ('code', '=like', '413%'),
             ('code', '=like', '414%'),
             ('code', '=like', '415%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_92" model="account.financial.report">
             <field name="name">Cobros por Cuenta de Terceros (416)</field>
@@ -1138,7 +1138,7 @@
             <field name="sequence">92</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '416%')]"/>
+            <field name="account_code_domain">[('code', '=like', '416%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_93" model="account.financial.report">
@@ -1148,7 +1148,7 @@
             <field name="sequence">93</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '417%')]"/>
+            <field name="account_code_domain">[('code', '=like', '417%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_94" model="account.financial.report">
@@ -1159,12 +1159,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '418%'),
             ('code', '=like', '419%'),
             ('code', '=like', '420%'),
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_95" model="account.financial.report">
             <field name="name">Cuentas por Pagar - Activos Fijos Tangibles (421-424)</field>
@@ -1174,13 +1174,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '421%'),
             ('code', '=like', '422%'),
             ('code', '=like', '423%'),
             ('code', '=like', '424%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_96" model="account.financial.report">
             <field name="name">Cuentas por Pagar del Proceso Inversionista (425-429)</field>
@@ -1190,14 +1190,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '425%'),
             ('code', '=like', '426%'),
             ('code', '=like', '427%'),
             ('code', '=like', '428%'),
             ('code', '=like', '429%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_97" model="account.financial.report">
             <field name="name">Cobros Anticipados (430-433)</field>
@@ -1207,13 +1207,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '430%'),
             ('code', '=like', '431%'),
             ('code', '=like', '432%'),
             ('code', '=like', '433%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_98" model="account.financial.report">
             <field name="name">Materiales Recibidos de Forma Anticipada (434)</field>
@@ -1222,7 +1222,7 @@
             <field name="sequence">98</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '434%')]"/>
+            <field name="account_code_domain">[('code', '=like', '434%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_99" model="account.financial.report">
@@ -1233,14 +1233,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '435%'),
             ('code', '=like', '436%'),
             ('code', '=like', '437%'),
             ('code', '=like', '438%'),
             ('code', '=like', '439%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_100" model="account.financial.report">
             <field name="name">Obligaciones con el Presupuesto del Estado (440-449)</field>
@@ -1249,7 +1249,7 @@
             <field name="sequence">100</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '44%')]"/>
+            <field name="account_code_domain">[('code', '=like', '44%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_101" model="account.financial.report">
@@ -1260,13 +1260,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '450%'),
             ('code', '=like', '451%'),
             ('code', '=like', '452%'),
             ('code', '=like', '453%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_102" model="account.financial.report">
             <field name="name">Nóminas por Pagar (455-459)</field>
@@ -1276,14 +1276,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '455%'),
             ('code', '=like', '456%'),
             ('code', '=like', '457%'),
             ('code', '=like', '458%'),
             ('code', '=like', '459%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_103" model="account.financial.report">
             <field name="name">Retenciones por Pagar (460-469)</field>
@@ -1292,7 +1292,7 @@
             <field name="sequence">103</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '46%')]"/>
+            <field name="account_code_domain">[('code', '=like', '46%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_104" model="account.financial.report">
@@ -1302,7 +1302,7 @@
             <field name="sequence">104</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '47%')]"/>
+            <field name="account_code_domain">[('code', '=like', '47%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_105" model="account.financial.report">
@@ -1312,7 +1312,7 @@
             <field name="sequence">105</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '48%')]"/>
+            <field name="account_code_domain">[('code', '=like', '48%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_106" model="account.financial.report">
@@ -1322,7 +1322,7 @@
             <field name="sequence">106</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '49%')]"/>
+            <field name="account_code_domain">[('code', '=like', '49%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_107" model="account.financial.report">
@@ -1333,7 +1333,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|', '|', '|',
             ('code', '=like', '493%'),
             ('code', '=like', '494%'),
@@ -1342,7 +1342,7 @@
             ('code', '=like', '497%'),
             ('code', '=like', '498%'),
             ('code', '=like', '499%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_108" model="account.financial.report">
             <field name="name">Provisión para Pagos de los Subsidios de Seguridad Social a Corto Plazo (500)</field>
@@ -1351,7 +1351,7 @@
             <field name="sequence">108</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_88"/>
-            <field name="account_ids" search="[('code', '=like', '500%')]"/>
+            <field name="account_code_domain">[('code', '=like', '500%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_110" model="account.financial.report">
@@ -1370,14 +1370,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '510%'),
             ('code', '=like', '511%'),
             ('code', '=like', '512%'),
             ('code', '=like', '513%'),
             ('code', '=like', '514%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_112" model="account.financial.report">
             <field name="name">Cuentas por Pagar a Largo Plazo (515-518)</field>
@@ -1387,13 +1387,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '515%'),
             ('code', '=like', '516%'),
             ('code', '=like', '517%'),
             ('code', '=like', '518%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_113" model="account.financial.report">
             <field name="name">Préstamos Recibidos por Pagar a Largo Plazo (520-524)</field>
@@ -1403,14 +1403,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '520%'),
             ('code', '=like', '521%'),
             ('code', '=like', '522%'),
             ('code', '=like', '523%'),
             ('code', '=like', '524%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_114" model="account.financial.report">
             <field name="name">Obligaciones a Largo Plazo (525-532)</field>
@@ -1420,7 +1420,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|', '|', '|', '|',
             ('code', '=like', '525%'),
             ('code', '=like', '526%'),
@@ -1430,7 +1430,7 @@
             ('code', '=like', '530%'),
             ('code', '=like', '531%'),
             ('code', '=like', '532%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_115" model="account.financial.report">
             <field name="name">Otras Provisiones a Largo Plazo (533-539)</field>
@@ -1440,7 +1440,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|', '|', '|',
             ('code', '=like', '533%'),
             ('code', '=like', '534%'),
@@ -1449,7 +1449,7 @@
             ('code', '=like', '537%'),
             ('code', '=like', '538%'),
             ('code', '=like', '539%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_116" model="account.financial.report">
             <field name="name">Bonos por Pagar (540)-(144)-(363)</field>
@@ -1459,12 +1459,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '540%'),
             ('code', '=like', '144%'),
             ('code', '=like', '363%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_117" model="account.financial.report">
             <field name="name">Bonos Suscritos (541)</field>
@@ -1474,7 +1474,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_110"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[('code', '=like', '541%')]"/>
+            <field name="account_code_domain">[('code', '=like', '541%')]</field>
         </record>
         <record id="ncc_financial_report_es_118" model="account.financial.report">
             <field name="name">Pasivos Diferidos</field>
@@ -1492,13 +1492,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_118"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '545%'),
             ('code', '=like', '546%'),
             ('code', '=like', '547%'),
             ('code', '=like', '548%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_120" model="account.financial.report">
             <field name="name">Ingresos Diferidos por Donaciones Recibidas (549)</field>
@@ -1507,7 +1507,7 @@
             <field name="sequence">120</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_118"/>
-            <field name="account_ids" search="[('code', '=like', '549%')]"/>
+            <field name="account_code_domain">[('code', '=like', '549%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_121" model="account.financial.report">
@@ -1526,7 +1526,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_121"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|', '|', '|', '|', '|', '|',
             ('code', '=like', '555%'),
             ('code', '=like', '556%'),
@@ -1538,7 +1538,7 @@
             ('code', '=like', '562%'),
             ('code', '=like', '563%'),
             ('code', '=like', '564%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_123" model="account.financial.report">
             <field name="name">Cuentas por Pagar Diversas (565-568)</field>
@@ -1548,13 +1548,13 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_121"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|',
             ('code', '=like', '565%'),
             ('code', '=like', '566%'),
             ('code', '=like', '567%'),
             ('code', '=like', '568%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_124" model="account.financial.report">
             <field name="name">Cuentas por Pagar – Compra de Monedas (569)</field>
@@ -1563,7 +1563,7 @@
             <field name="sequence">124</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_121"/>
-            <field name="account_ids" search="[('code', '=like', '569%')]"/>
+            <field name="account_code_domain">[('code', '=like', '569%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_125" model="account.financial.report">
@@ -1574,14 +1574,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_121"/>
             <field name="style_overwrite">2</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '570%'),
             ('code', '=like', '571%'),
             ('code', '=like', '572%'),
             ('code', '=like', '573%'),
             ('code', '=like', '574%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_126" model="account.financial.report">
             <field name="name">Obligación con el Presupuesto del Estado por Garantía Activada (575)</field>
@@ -1590,7 +1590,7 @@
             <field name="sequence">126</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_121"/>
-            <field name="account_ids" search="[('code', '=like', '575%')]"/>
+            <field name="account_code_domain">[('code', '=like', '575%')]</field>
             <field name="style_overwrite">2</field>
         </record>
         <record id="ncc_financial_report_es_127" model="account.financial.report">
@@ -1615,7 +1615,7 @@
             <field name="sequence">129</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '600%')]"/>
+            <field name="account_code_domain">[('code', '=like', '600%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_130" model="account.financial.report">
@@ -1625,7 +1625,7 @@
             <field name="sequence">130</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '601%')]"/>
+            <field name="account_code_domain">[('code', '=like', '601%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_132" model="account.financial.report">
@@ -1635,7 +1635,7 @@
             <field name="sequence">132</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '620%')]"/>
+            <field name="account_code_domain">[('code', '=like', '620%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_133" model="account.financial.report">
@@ -1645,7 +1645,7 @@
             <field name="sequence">133</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '621%')]"/>
+            <field name="account_code_domain">[('code', '=like', '621%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_134" model="account.financial.report">
@@ -1656,14 +1656,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
             <field name="style_overwrite">1</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '630%'),
             ('code', '=like', '631%'),
             ('code', '=like', '632%'),
             ('code', '=like', '633%'),
             ('code', '=like', '634%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_135" model="account.financial.report">
             <field name="name">Subvención por Pérdida (635-639)</field>
@@ -1673,14 +1673,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
             <field name="style_overwrite">1</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '635%'),
             ('code', '=like', '636%'),
             ('code', '=like', '637%'),
             ('code', '=like', '638%'),
             ('code', '=like', '639%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_136" model="account.financial.report">
             <field name="name">Reservas para Contingencias (645)</field>
@@ -1689,7 +1689,7 @@
             <field name="sequence">136</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '645%')]"/>
+            <field name="account_code_domain">[('code', '=like', '645%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_137" model="account.financial.report">
@@ -1700,7 +1700,7 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
             <field name="style_overwrite">1</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|','|', '|', '|', '|',
             ('code', '=like', '646%'),
             ('code', '=like', '647%'),
@@ -1711,7 +1711,7 @@
             ('code', '=like', '652%'),
             ('code', '=like', '653%'),
             ('code', '=like', '654%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_140" model="account.financial.report">
             <field name="name">Donaciones Entregadas - Nacionales (626)</field>
@@ -1720,7 +1720,7 @@
             <field name="sequence">140</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '626%')]"/>
+            <field name="account_code_domain">[('code', '=like', '626%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_141" model="account.financial.report">
@@ -1730,7 +1730,7 @@
             <field name="sequence">141</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '627%')]"/>
+            <field name="account_code_domain">[('code', '=like', '627%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_142" model="account.financial.report">
@@ -1740,7 +1740,7 @@
             <field name="sequence">142</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '690%')]"/>
+            <field name="account_code_domain">[('code', '=like', '690%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_143" model="account.financial.report">
@@ -1750,7 +1750,7 @@
             <field name="sequence">143</field>
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
-            <field name="account_ids" search="[('code', '=like', '691%')]"/>
+            <field name="account_code_domain">[('code', '=like', '691%')]</field>
             <field name="style_overwrite">1</field>
         </record>
         <record id="ncc_financial_report_es_144" model="account.financial.report">
@@ -1761,14 +1761,14 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
             <field name="style_overwrite">1</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|', '|', '|',
             ('code', '=like', '640%'),
             ('code', '=like', '641%'),
             ('code', '=like', '642%'),
             ('code', '=like', '643%'),
             ('code', '=like', '644%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_145" model="account.financial.report">
             <field name="name">Revalorización de Activos Fijos Tangibles (613 - 615)</field>
@@ -1778,12 +1778,12 @@
             <field name="display_detail">detail_with_hierarchy</field>
             <field name="parent_id" ref="ncc_financial_report_es_patrimonio"/>
             <field name="style_overwrite">1</field>
-            <field name="account_ids" search="[
+            <field name="account_code_domain">[
             '|', '|',
             ('code', '=like', '613%'),
             ('code', '=like', '614%'),
             ('code', '=like', '615%')
-            ]"/>
+            ]</field>
         </record>
         <record id="ncc_financial_report_es_150" model="account.financial.report">
             <field name="name">TOTAL DE PATRIMONIO NETO</field>

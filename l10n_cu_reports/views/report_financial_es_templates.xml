@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="report_financial_bs">
-        <t t-call="web.html_container">
             <t t-call="web.basic_layout">
                 <div class="page">
                     <style>.cu_bb{
@@ -62,13 +61,13 @@
                                     </t>
                                     <td class="cu_bb cu_bt cu_bl cu_br"
                                         style="width: 65%;">
-                                        <span style="color: white;" t-esc="'..' * int(a.get('level', 0))"/>
-                                        <span t-att-style="style" t-esc="a.get('name')"/>
+                                        <span style="color: white;" t-out="'..' * int(a.get('level', 0))"/>
+                                        <span t-att-style="style" t-out="a.get('name')"/>
                                     </td>
                                     <td class="text-right cu_bb cu_bt cu_bl cu_br">
                                         <t t-if="a.get('name') not in ('ACTIVO', 'PASIVO', 'PATRIMONIO')">
                                             <span t-if="not int(a.get('level')) &gt; 3"
-                                                    t-esc="a.get('sequence')"/>
+                                                    t-out="a.get('sequence')"/>
                                         </t>
                                     </td>
                                     <td class="text-right cu_bb cu_bt cu_bl cu_br">
@@ -77,20 +76,20 @@
                                     <td class="text-right cu_bb cu_bt cu_bl cu_br">
                                         <t t-if="a.get('name') not in ('ACTIVO', 'PASIVO', 'PATRIMONIO') and a.get('plan_anual')">
                                             <span t-if="not int(a.get('level')) &gt; 3"
-                                                    t-esc="a.get('plan_anual')"
+                                                    t-out="a.get('plan_anual')"
                                                     t-options="{'widget': 'monetary', 'display_currency': res_company.currency_id}"/>
                                         </t>
                                     </td>
                                     <td class="text-right cu_bb cu_bt cu_bl cu_br">
                                         <t t-if="a.get('name') not in ('ACTIVO', 'PASIVO', 'PATRIMONIO') and a.get('apertura')">
                                             <span t-if="not int(a.get('level')) &gt; 3"
-                                                    t-esc="a.get('apertura')"
+                                                    t-out="a.get('apertura')"
                                                     t-options="{'widget': 'monetary', 'display_currency': res_company.currency_id}"/>
                                         </t>
                                     </td>
                                     <td class="text-right cu_bb cu_bt cu_bl cu_br">
                                         <t t-if="a.get('name') not in ('ACTIVO', 'PASIVO', 'PATRIMONIO')">
-                                            <span t-att-style="style" t-esc="a.get('balance')"
+                                            <span t-att-style="style" t-out="a.get('balance')"
                                                     t-options="{'widget': 'monetary', 'display_currency': res_company.currency_id}"/>
                                         </t>
                                     </td>
@@ -101,6 +100,5 @@
                     <t t-call="l10n_cu_reports.internal_financial_layout_footer"/>
                 </div>
             </t>
-        </t>
     </template>
 </odoo>

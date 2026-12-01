@@ -6,6 +6,7 @@ class AccountFinancialReport(models.Model):
 
     plan_anual = fields.Float("Plan Anual", help="Lo que se definió en el presupuesto.")
     apertura = fields.Float("Apertura")
+    account_code_domain = fields.Text(copy=False)
     visible = fields.Boolean('Visible', default=True)
     type = fields.Selection(selection_add=[
         # ('account_group', 'Account Group'),

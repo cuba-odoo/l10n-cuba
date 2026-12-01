@@ -1,6 +1,7 @@
 # -*- coding: utf-8 -*-
 
 from odoo import api, models, _
+from ast import literal_eval
 import os
 
 class ReportFinancial(models.AbstractModel):
@@ -16,7 +17,14 @@ class ReportFinancial(models.AbstractModel):
             res[report.id] = dict((fn, 0.0) for fn in fields)
             if report.type == 'accounts':
                 # it's the sum of the linked accounts
-                res[report.id]['account'] = self._compute_account_balance(report.account_ids)
+                accounts = report.account_ids
+                if report.account_code_domain:
+                    company = self.env['res.company'].browse(self.env.context.get('company_id')) or self.env.company
+                    accounts = self.env['account.account'].with_company(company).search([
+                        ('company_ids', 'parent_of', company.id),
+                        *literal_eval(report.account_code_domain.strip()),
+                    ])
+                res[report.id]['account'] = self._compute_account_balance(accounts)
                 for value in res[report.id]['account'].values():
                     for field in fields:
                         res[report.id][field] += value.get(field)

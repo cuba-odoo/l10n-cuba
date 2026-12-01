@@ -18,7 +18,7 @@
                     </th>
                     <th style="vertical-align:middle; width: 20%; border: 1px solid black !important;"
                         colspan="2">
-                        <strong t-esc="data['account_report_id'][1]"/>
+                        <strong t-out="data['account_report_id'][1]"/>
                     </th>
                     <th style="vertical-align:middle; width: 20%; border: 1px solid black !important;">
                         <ul class="list-inline">
@@ -31,7 +31,7 @@
                                 <span class="topage"/>
                             </li>
                         </ul>
-                        <t t-raw="0"/>
+                        <t t-out="0"/>
                     </th>
                 </tr>
                 <tr>
@@ -40,7 +40,7 @@
                         <br/>
                         <span>
                             <t t-if="data['date_to']">
-                                <span t-esc="time.strftime('%d-%m-%Y', time.strptime(data['date_to'],'%Y-%m-%d'))"/>
+                                <span t-out="time.strftime('%d-%m-%Y', time.strptime(str(data['date_to']),'%Y-%m-%d'))"/>
                             </t>
                         </span>
                     </td>
@@ -48,13 +48,13 @@
                         <strong>UNIDAD DE MEDIDA:</strong>
                         <br/>
                         <t t-if="res_company.currency_id.name == 'CUP'">Pesos cubanos con dos decimales</t>
-                        <t t-else="" t-out="res_company.currency_id.name"/>
+                        <t t-if="res_company.currency_id.name != 'CUP'" t-out="res_company.currency_id.name"/>
                     </td>
                 </tr>
                 <tr>
                     <td colspan="8" style="border: 1px solid black !important;">
                         Entidad:
-                        <span t-esc="res_company.name"/>
+                        <span t-out="res_company.name"/>
                     </td>
                 </tr>
                 <tr>
@@ -96,18 +96,18 @@
                     <td style="border: 1px solid black !important;"></td>
                     <td style="border: 1px solid black !important;">
                         <span t-att-style="not res_company.company_registry and 'color: white;'"
-                              t-esc="res_company.company_registry or '.'"/>
+                              t-out="res_company.company_registry or '.'"/>
                     </td>
                     <td style="border: 1px solid black !important;"
                         colspan="2"></td>
                     <td style="border: 1px solid black !important;"></td>
                     <td style="border: 1px solid black !important;">
                         <span t-att-style="not res_company.partner_id.state_id and 'color: white;'"
-                              t-esc="res_company.partner_id.state_id and res_company.state_id.code or '.'"/>
+                              t-out="res_company.partner_id.state_id and res_company.state_id.code or '.'"/>
                     </td>
                     <td style="border: 1px solid black !important;">
                         <span t-att-style="not res_company.partner_id.municipality_id and 'color: white;'"
-                              t-esc="res_company.partner_id.municipality_id and res_company.partner_id.municipality_id.code or '.'"/>
+                              t-out="res_company.partner_id.municipality_id and res_company.partner_id.municipality_id.code or '.'"/>
                     </td>
                 </tr>
             </thead>
@@ -154,17 +154,17 @@
                                 <td>
                                     <span>DÍA</span>
                                     <br/>
-                                    <span t-esc="date.strftime('%d')"/>
+                                    <span t-out="date.strftime('%d')"/>
                                 </td>
                                 <td>
                                     <span>MES</span>
                                     <br/>
-                                    <span t-esc="date.strftime('%m')"/>
+                                    <span t-out="date.strftime('%m')"/>
                                 </td>
                                 <td>
                                     <span align="center">AÑO</span>
                                     <br/>
-                                    <span t-esc="date.strftime('%Y')"/>
+                                    <span t-out="date.strftime('%Y')"/>
                                 </td>
                             </tr>
                         </table>

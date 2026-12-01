@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <odoo>
     <template id="report_financial_5927_00">
-        <t t-call="web.html_container">
             <t t-call="web.basic_layout">
                 <div class="page">
                     <style>.cu_bb{
@@ -61,12 +60,12 @@
                                         <t t-set="style" t-value="'font-weight: bold;'"/>
                                     </t>
                                     <td style="width: 60%; border: 1px solid black !important;">
-                                        <span style="color: white;" t-esc="'..' * int(a.get('level', 0))"/>
-                                        <span t-att-style="style" t-esc="a.get('name')"/>
+                                        <span style="color: white;" t-out="'..' * int(a.get('level', 0))"/>
+                                        <span t-att-style="style" t-out="a.get('name')"/>
                                     </td>
                                     <td class="text-right"
                                         style="border: 1px solid black !important;">
-                                        <span t-if="not int(a.get('level')) &gt; 3" t-esc="a.get('sequence')"/>
+                                        <span t-if="not int(a.get('level')) &gt; 3" t-out="a.get('sequence')"/>
                                     </td>
                                     <td class="text-right"
                                         style="border: 1px solid black !important;">
@@ -74,19 +73,19 @@
                                     </td>
                                     <td class="text-right"
                                         style="border: 1px solid black !important;">
-                                        <span t-if="not int(a.get('level')) &gt; 3" t-esc="a.get('plan_anual')"
+                                        <span t-if="not int(a.get('level')) &gt; 3" t-out="a.get('plan_anual')"
                                                 t-options="{'widget': 'monetary', 'display_currency': res_company.currency_id}"/>
                                     </td>
                                     <td class="text-right"
                                         style="border: 1px solid black !important;">
                                         <t t-if="a.get('apertura')">
-                                            <span t-if="not int(a.get('level')) &gt; 3" t-esc="a.get('apertura')"
+                                            <span t-if="not int(a.get('level')) &gt; 3" t-out="a.get('apertura')"
                                                     t-options="{'widget': 'monetary', 'display_currency': res_company.currency_id}"/>
                                         </t>
                                     </td>
                                     <td class="text-right"
                                         style="border: 1px solid black !important;">
-                                        <span t-att-style="style" t-esc="a.get('balance')"
+                                        <span t-att-style="style" t-out="a.get('balance')"
                                                 t-options="{'widget': 'monetary', 'display_currency': res_company.currency_id}"/>
                                     </td>
                                 </t>
@@ -96,6 +95,5 @@
                     <t t-call="l10n_cu_reports.internal_financial_layout_footer"/>
                 </div>
             </t>
-        </t>
     </template>
 </odoo>

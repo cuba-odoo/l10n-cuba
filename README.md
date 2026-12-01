@@ -4,7 +4,7 @@
 
 ### Migración en desarrollo
 
-Se verificó la instalación de ocho módulos en una base nueva de Odoo 20. La actualización desde Odoo 19 y la generación de informes PDF y XLSX con datos contables siguen pendientes. El módulo de bancos requiere adaptar el catálogo a la API bancaria de Odoo 20. Contratos, ausencias y nómina requieren resolver las dependencias `hr_contract` y `hr_payroll`.
+Se verificó la instalación de ocho módulos en una base nueva de Odoo 20. Se generaron los cinco estados financieros en PDF y XLSX con datos ficticios. Se validaron los importes de situación, rendimiento y valor agregado. Siguen pendientes la revisión de la presentación PDF y la actualización desde Odoo 19. El módulo de bancos requiere adaptar el catálogo a la API bancaria de Odoo 20. Contratos, ausencias y nómina requieren resolver las dependencias `hr_contract` y `hr_payroll`.
 
 Repositorio de código del proyecto de localización cubana para el software de gestión integral Odoo. 
 
@@ -30,7 +30,7 @@ addon | versión | resumen
 [l10n_cu_hr_payroll_enterprise](l10n_cu_hr_payroll_enterprise/) | 20.0.1.1.0 | Nómina cubana para Odoo Enterprise.
 [l10n_cu_portal](l10n_cu_portal/) | 20.0.1.0.0 | Direcciones cubanas en el portal.
 [l10n_cu_pos](l10n_cu_pos/) | 20.0.1.0.0 | Adaptaciones del punto de venta.
-[l10n_cu_reports](l10n_cu_reports/) | 20.0.1.0.0 | Estados financieros según las Normas Cubanas de Información Financiera.
+[l10n_cu_reports](l10n_cu_reports/) | 20.0.1.1.0 | Estados financieros según las Normas Cubanas de Información Financiera.
 [l10n_cu_website_sale](l10n_cu_website_sale/) | 20.0.2.0.0 | Direcciones y municipios en la tienda.
 
 [//]: # (end addons)
